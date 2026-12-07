@@ -1,0 +1,21 @@
+# Chaves privadas e credenciais
+*.pem
+*.key
+.env
+.env.*
+
+# Arquivos de backup
+*.tar.gz
+
+# Logs
+*.log
+
+# Arquivos temporarios
+*.tmp
+
+# Configuracoes locais do VS Code
+.vscode/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
